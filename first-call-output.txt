@@ -1,0 +1,9 @@
+GET /onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN  ->  HTTP 200
+
+Token        : Jupiter (JUP)
+Price (USD)  : $0.1999
+24h volume   : $3,199,532.5543
+Liquidity    : $3,167,215.8219 (total across its pools)
+Top pool     : JUP / SOL - $1,376,731.3891 in reserves
+
+Fetched at   : 2026-12-08T13:41:38.687Z

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scam Airdrop Checker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-glow"></div>
+<main class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="logo">🛡️</div>
+      <div>
+        <h1>Scam Airdrop Checker</h1>
+        <p class="sub">Paste a Solana wallet. See which tokens look like scams, before you click anything.</p>
+      </div>
+    </div>
+    <div class="powered"><span class="dot sol"></span>Solana <span class="plus">+</span> <span class="dot cg"></span>CoinGecko API</div>
+  </header>
+
+  <form id="form" class="search" autocomplete="off">
+    <input id="wallet" type="text" spellcheck="false" placeholder="Paste a Solana wallet address…" aria-label="Solana wallet address">
+    <button id="go" type="submit">Check wallet</button>
+  </form>
+  <div class="hint">No wallet connection needed. We only read public data. <a href="#" id="example">Try an example wallet</a></div>
+
+  <div class="tip">💡 <b>Tip:</b> Never click links in airdropped token names. Random tokens in your wallet are bait, you don't have to do anything with them.</div>
+
+  <div id="status" class="status" hidden></div>
+  <section id="results" hidden>
+    <div class="summary" id="summary"></div>
+    <div class="toolbar">
+      <div class="chips" id="filters"></div>
+      <label class="sort">Sort
+        <select id="sort"><option value="risk">Risk first</option><option value="value">Value (USD)</option></select>
+      </label>
+    </div>
+    <div id="list" class="list"></div>
+    <button id="more" class="more" hidden></button>
+    <p id="notes" class="notes"></p>
+  </section>
+
+  <footer class="foot">Risk signals only, not financial advice. Data: CoinGecko API + Solana.</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
